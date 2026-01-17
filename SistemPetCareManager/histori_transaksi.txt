@@ -1,0 +1,3 @@
+Hewan: Asep | Jenis: Kucing | Layanan: Mandi | Total: Rp 70000.0
+Hewan: Blacky | Jenis: Hamster | Layanan: Mandi | Total: Rp 35000.0
+Hewan: Mamba | Jenis: kucing | Layanan: Mandi | Total: Rp 50000.0

@@ -1,0 +1,3 @@
+Asep,Kucing,8.0
+Blacky,Hamster,1.0
+Mamba,kucing,4.0
